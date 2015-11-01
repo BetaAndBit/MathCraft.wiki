@@ -17,6 +17,7 @@ MathCraft to zbiór zagadek i zadań pozwalających na ćwiczenie wyobraźni prz
 
 ### Dzielenie całkowitoliczbowe - Bryły 3D
 
+* [Kostka 3D, dzielenie](https://github.com/BetaAndBit/MathCraft/wiki/Zagadka-3D:-Kostka-dzielenie)
 ## Matematyka wymaga kreatywności!
 
 Każde z zadanie można rozwiązać na kilka sposobów. Zachęcajmy dzieci do szukania różnych rozwiązań.
