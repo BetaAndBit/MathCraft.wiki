@@ -1,0 +1,1 @@
+Projekt z serii Niesamowite Przygody Bety i Bita realizowany przez [Fundację SmarterPoland.pl](http://smarterpoland.pl). 
