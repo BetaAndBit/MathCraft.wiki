@@ -11,6 +11,6 @@ Liczbę bloków można wyznaczyć na wiele sposobów. Czy potrafisz wskazać dwa
 ## Plany i ilustracje
 
 <img src="https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/most/most_front.png.jpg" width="45%"/>
-<img src="https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/most/most_right.png.jpg" width="45%"/>
 <img src="https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/most/most_left.png.jpg" width="45%"/>
 <img src="https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/most/most_top.png.jpg" width="45%"/>
+<img src="https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/most/most_right.png.jpg" width="45%"/>
