@@ -1,10 +1,10 @@
 ## Opis:
-Kostka jest zbudowana z brzozowych desek.
+Duża Kostka jest zbudowana z bloków cegły.
 Ma wysokość, szerokość i głębokość pięciu bloków. 
 Na każdej ścianie wywiercone są cztery tunele, równomiernie rozmieszczone.
 
 ## Zadanie:
-Ile bloków [Brzozowych desek](http://minecraft-pl.gamepedia.com/Deski) jest potrzebnych aby zbudować taką kostkę?
+Ile bloków [Czerwonej Cegły](http://minecraft-pl.gamepedia.com/Czerwone_ceg%C5%82y) jest potrzebnych aby zbudować taką kostkę?
 
 Liczbę bloków można wyznaczyć na wiele sposobów. Czy potrafisz wskazać dwa różne? 
 
