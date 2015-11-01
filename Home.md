@@ -15,6 +15,7 @@ MathCraft to zbiór zagadek i zadań pozwalających na ćwiczenie wyobraźni prz
 * [Piramida 3D](https://github.com/BetaAndBit/MathCraft/wiki/Zagadka-3D:-Piramida-3)
 * [Kostka 3D](https://github.com/BetaAndBit/MathCraft/wiki/Zagadka-3D:-Kostka)
 * [Domek 3D](https://github.com/BetaAndBit/MathCraft/wiki/Zagadka-3D:-Domek-6)
+* [Złoty Most](https://github.com/BetaAndBit/MathCraft/wiki/Zagadka-3D:-Z%C5%82oty-Most)
 * [Duża Kostka 3D](https://github.com/BetaAndBit/MathCraft/wiki/Zagadka-3D:-Du%C5%BCa-Kostka)
 
 ### Dzielenie całkowitoliczbowe - Bryły 3D
