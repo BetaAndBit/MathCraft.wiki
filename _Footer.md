@@ -1,1 +1,1 @@
-MathCraft to projekt z serii Niesamowite Przygody Bety i Bita realizowany przez [Fundację SmarterPoland.pl](http://smarterpoland.pl). 
+MathCraft to projekt z serii [Niesamowite Przygody Bety i Bita](http://biecek.pl/BetaBit/) realizowany przez [Fundację SmarterPoland.pl](http://smarterpoland.pl). 
