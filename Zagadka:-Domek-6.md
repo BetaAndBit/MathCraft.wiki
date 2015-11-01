@@ -8,6 +8,8 @@ Miejsce na drzwi ma dwie kratki szerokości i dwie wysokości.
 ## Zadanie:
 Ile bloków [Bruku](http://minecraft-pl.gamepedia.com/Bruk) jest potrzebnych aby zbudować taki domek?
 
+## Plany i ilustracje
+
 ![](https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/jama6/draw_jama6.jpg)
 
 ![](https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/jama6/front_jama6.jpg)
