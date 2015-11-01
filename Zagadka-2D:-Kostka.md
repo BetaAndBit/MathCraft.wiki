@@ -10,6 +10,6 @@ Liczbę bloków można wyznaczyć na wiele sposobów. Czy potrafisz wskazać dwa
 
 ## Plany i ilustracje
 
-![](https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/kostka3/kostka3.jpg)
+<img src="https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/kostka3/kostka3.jpg" width="45%"/>
 
-![](https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/kostka3/top2_kostka3.png.jpg)
+<img src="https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/kostka3/top2_kostka3.png.jpg" width="45%"/>
