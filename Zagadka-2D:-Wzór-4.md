@@ -10,7 +10,5 @@ Liczbę bloków można wyznaczyć na wiele sposobów. Czy potrafisz wskazać trz
 
 ## Plany i ilustracje
 
-![](https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/wzor4/draw_wzor4.jpg)
-
-![](https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/wzor4/top_wzor4.png.jpg)
-
+<img src="https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/wzor4/draw_wzor4.jpg" width="45%"/>
+<img src="https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/wzor4/top_wzor4.png.jpg" width="45%"/>
