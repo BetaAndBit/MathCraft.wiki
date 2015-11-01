@@ -10,4 +10,4 @@ Liczbę bloków można wyznaczyć na wiele sposobów. Czy potrafisz wskazać dwa
 
 ## Plany i ilustracje
 
-<img src="https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/kostka5/top2_kostka5.png.jpg" width="45%"/>
+<img src="https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/kostka5/top_kostka5.png.jpg" width="45%"/>
