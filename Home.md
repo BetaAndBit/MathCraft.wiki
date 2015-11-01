@@ -4,12 +4,14 @@ MathCraft to zbiór zagadek i zadań pozwalających na ćwiczenie wyobraźni prz
 
 # Zadania
 
-## Dodawanie i mnożenie do 100
+## Dodawanie i mnożenie do 100 - Bryły 2D
+
+## Dodawanie i mnożenie do 100 - Bryły 3D
 
 * [Domek 6](https://github.com/BetaAndBit/MathCraft/wiki/Zagadka:-Domek-6)
 * [Piramida 3](https://github.com/BetaAndBit/MathCraft/wiki/Zagadka:-Piramida-3)
 
-## Dzielenie całkowitoliczbowe
+## Dzielenie całkowitoliczbowe - Bryły 3D
 
 # Matematyka wymaga kreatywności!
 
