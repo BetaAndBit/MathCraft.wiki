@@ -10,8 +10,6 @@ Ile bloków [Bruku](http://minecraft-pl.gamepedia.com/Bruk) jest potrzebnych aby
 
 ## Plany i ilustracje
 
-![](https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/jama6/draw_jama6.jpg)
-
-![](https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/jama6/front_jama6.jpg)
-
-![](https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/jama6/top_jama6.jpg)
+<img src="https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/jama6/draw_jama6.jpg" width="45%"/>
+<img src="https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/jama6/front_jama6.jpg" width="45%"/>
+<img src="https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/jama6/top_jama6.jpg" width="45%"/>
