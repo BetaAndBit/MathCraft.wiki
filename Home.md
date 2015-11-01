@@ -7,6 +7,7 @@ MathCraft to zbiór zagadek i zadań pozwalających na ćwiczenie wyobraźni prz
 ## Dodawanie i mnożenie do 100
 
 * [Domek 6](https://github.com/BetaAndBit/MathCraft/wiki/Zagadka:-Domek-6)
+* [Piramida 3](https://github.com/BetaAndBit/MathCraft/wiki/Zagadka:-Piramida-3)
 
 ## Dzielenie całkowitoliczbowe
 
