@@ -12,6 +12,6 @@ Ile bloków [Piaskowca](http://minecraft-pl.gamepedia.com/Piaskowiec) jest potrz
 
 ![](https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/piramida3/draw_piramida3.jpg)
 
-![](https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/piramida3/front_piramida3.jpg)
+![](https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/piramida3/front_piramida3.png.jpg)
 
-![](https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/piramida3/top_piramida3.jpg)
+![](https://raw.githubusercontent.com/BetaAndBit/MathCraft/master/structures/piramida3/top_piramida3.png.jpg)
