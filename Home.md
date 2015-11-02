@@ -12,6 +12,7 @@ MathCraft to zbiór zagadek i zadań pozwalających na ćwiczenie wyobraźni prz
 
 ### Dodawanie i mnożenie do 100 - Bryły 3D
 
+* [Biblioteka 3D](https://github.com/BetaAndBit/MathCraft/wiki/Zagadka-3D:-Biblioteczka)
 * [Piramida 3D](https://github.com/BetaAndBit/MathCraft/wiki/Zagadka-3D:-Piramida-3)
 * [Kostka 3D](https://github.com/BetaAndBit/MathCraft/wiki/Zagadka-3D:-Kostka)
 * [Domek 3D](https://github.com/BetaAndBit/MathCraft/wiki/Zagadka-3D:-Domek-6)
@@ -21,6 +22,7 @@ MathCraft to zbiór zagadek i zadań pozwalających na ćwiczenie wyobraźni prz
 ### Dzielenie całkowitoliczbowe - Bryły 3D
 
 * [Kostka 3D, dzielenie](https://github.com/BetaAndBit/MathCraft/wiki/Zagadka-3D:-Kostka-dzielenie)
+* [Biblioteka 3D](https://github.com/BetaAndBit/MathCraft/wiki/Zagadka-3D:-Biblioteczka-Mno%C5%BCenie)
 
 ## Matematyka wymaga kreatywności!
 
