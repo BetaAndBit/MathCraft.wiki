@@ -9,6 +9,7 @@ MathCraft to zbiór zagadek i zadań pozwalających na ćwiczenie wyobraźni prz
 * [Kostka 2D](https://github.com/BetaAndBit/MathCraft/wiki/Zagadka-2D:-Kostka)
 * [Deski 2D](https://github.com/BetaAndBit/MathCraft/wiki/Zagadka-2D:-Deski)
 * [Wzór 2D](https://github.com/BetaAndBit/MathCraft/wiki/Zagadka-2D:-Wz%C3%B3r-4)
+* [Mozaika](https://github.com/BetaAndBit/MathCraft/wiki/Zagadka-2D:-Mozaika)
 * [Duża Kostka 2D](https://github.com/BetaAndBit/MathCraft/wiki/Zagadka-2D:-Du%C5%BCa-Kostka)
 
 ### Dodawanie i mnożenie do 100 - Bryły 3D
