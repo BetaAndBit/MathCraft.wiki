@@ -1,4 +1,4 @@
-# MathCraft - Matematyka z Minecraft
+# MathCraft = Matematyka + Minecraft
 
 MathCraft to zbiór zagadek i zadań pozwalających na ćwiczenie wyobraźni przestrzennej oraz umiejętności dodawania, odejmowania, mnożenia i dzielenia na zadaniach ze świata Minecraft!
 
