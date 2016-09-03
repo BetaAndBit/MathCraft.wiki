@@ -30,6 +30,26 @@ https://www.raspberrypi.org/learning/getting-started-with-minecraft-pi/worksheet
 
 # Robimy irysy
 
+```
+
+addBlock <- function(x, y, z, b, conn) {
+  writeLines(paste0("world.setBlock(",round(x),",",round(y),",",round(z),",",round(b),")"), conn)
+}
+
+conn <- socketConnection(host="localhost", port = 4711, blocking=TRUE, server=FALSE, open="r+")
+
+writeLines("world.setBlocks(0,0,0,100,10,100,12)", conn)
+
+for (i in 1:nrow(iris)) {
+  addBlock(10*iris[i,"Sepal.Length"],
+           50 + 10*iris[i,"Sepal.Width"],
+           10*iris[i,"Petal.Length"],
+           13+as.numeric(iris[i,"Species"]), 
+           conn)
+}
+
+```
+
 
 
 
