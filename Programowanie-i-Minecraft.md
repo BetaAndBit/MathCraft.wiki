@@ -19,5 +19,17 @@ Kilka prostych funkcji jest tutaj
 
 https://arghbox.wordpress.com/tag/minecraft-pi/
 
+# Łączymy się z R
+
+con <- socketConnection(host="localhost", port = 4711, blocking=TRUE, server=FALSE, open="r+")
+resp <- writeLines("world.setBlocks(0,2,0,10,10,100,103)", con)
+
+Komendy w mcpi_protocol_spec
+
+# Robimy irysy
+
+
+
+
 
 
