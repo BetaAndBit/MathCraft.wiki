@@ -1,1 +1,11 @@
-W oparciu o https://www.nostarch.com/programwithminecraft/
+W oparciu o https://www.nostarch.com/programwithminecraft/.
+
+Zaczynamy od instalacji
+•	 Minecraft
+•	 Python 3
+•	 Java Development Kit
+•	 Minecraft Python API
+•	 Spigot Minecraft Server
+
+Tak jak opisano w 
+https://www.nostarch.com/download/LTPWM_ch01_update_online.pdf
