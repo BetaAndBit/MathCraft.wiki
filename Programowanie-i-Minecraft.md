@@ -37,16 +37,19 @@ addBlock <- function(x, y, z, b, conn) {
 }
 
 conn <- socketConnection(host="localhost", port = 4711, blocking=TRUE, server=FALSE, open="r+")
+baseline <- 70
 
-writeLines("world.setBlocks(0,0,0,100,10,100,12)", conn)
+writeLines(paste0("world.setBlocks(0,0,0,100,",baseline,",100,7)"), conn)
 
 for (i in 1:nrow(iris)) {
   addBlock(10*iris[i,"Sepal.Length"],
-           50 + 10*iris[i,"Sepal.Width"],
+           baseline + 10*iris[i,"Sepal.Width"],
            10*iris[i,"Petal.Length"],
            13+as.numeric(iris[i,"Species"]), 
            conn)
 }
+
+
 
 ```
 
