@@ -1,6 +1,7 @@
 W oparciu o https://www.nostarch.com/programwithminecraft/.
 
 Zaczynamy od instalacji
+
 •	 Minecraft
 •	 Python 3
 •	 Java Development Kit
