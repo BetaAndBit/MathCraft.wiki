@@ -26,7 +26,10 @@ resp <- writeLines("world.setBlocks(0,2,0,10,10,100,103)", con)
 
 Komendy w mcpi_protocol_spec
 
+https://www.raspberrypi.org/learning/getting-started-with-minecraft-pi/worksheet/
+
 # Robimy irysy
+
 
 
 
