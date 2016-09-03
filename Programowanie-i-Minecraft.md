@@ -19,6 +19,11 @@ Kilka prostych funkcji jest tutaj
 
 https://arghbox.wordpress.com/tag/minecraft-pi/
 
+Lista zaimplementowanych funkcji
+
+https://dev.bukkit.org/bukkit-plugins/raspberryjuice/
+
+
 # Łączymy się z R
 
 con <- socketConnection(host="localhost", port = 4711, blocking=TRUE, server=FALSE, open="r+")
