@@ -58,7 +58,7 @@ for (i in 1:nrow(iris)) {
 
 ```
 
-!(https://github.com/BetaAndBit/MathCraft/blob/master/minecRaft/iris1.png)
+![](https://github.com/BetaAndBit/MathCraft/blob/master/minecRaft/iris1.png)
 
 
 
